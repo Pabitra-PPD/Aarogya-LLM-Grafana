@@ -423,6 +423,33 @@
           "placement": "bottom"
         }
       }
+    },
+    {
+      "id": 9,
+      "type": "logs",
+      "title": "Live Application Logs (Loki)",
+      "datasource": {
+        "type": "loki",
+        "uid": "loki"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 12,
+        "w": 24,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "{service_name=\"aarogya-doctor-api\"}"
+        }
+      ],
+      "options": {
+        "showTime": true,
+        "showLabels": true,
+        "wrapLogMessage": true,
+        "enableLogDetails": true
+      }
     }
   ]
 }

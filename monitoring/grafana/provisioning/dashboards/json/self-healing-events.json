@@ -303,7 +303,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "{service_name=\"aarogya-doctor-api\"} |~ \"fallback_activation|recovery_check|primary_restoration\""
+          "expr": "{service_name=\"aarogya-doctor-api\"} |~ \"fallback_activation|recovery_check|primary_restoration|backup_unhealthy|backup_recovery|model_switch|fault_injection\""
         }
       ],
       "options": {

@@ -218,7 +218,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "{service_name=\"aarogya-doctor-api\"} |= \"ERROR\""
+          "expr": "{service_name=\"aarogya-doctor-api\"} | json | level=~\"ERROR|WARNING|CRITICAL\""
         }
       ],
       "options": {
